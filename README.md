@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Robert Kamau</h1>
-<h3 align="center">A passionate FullStack developer from Nairobi,Kenya/</h3>
+<h3 align="center">A passionate FullStack developer from Nairobi,Kenya</h3>
 
 - 🌱 I’m currently learning **Full-stack AI Engineering at Mctaba Labs**
 
