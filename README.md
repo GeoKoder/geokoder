@@ -1,7 +1,7 @@
 <!-- ═══════════════ HEADER ═══════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=220&section=header&text=Hi%2C%20I'm%20Orb&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%203D%20Animator&descSize=18&descAlignY=58" alt="Header banner" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=220&section=header&text=Hi%2C%20I'm%20GeoKoder&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%203D%20Animator&descSize=18&descAlignY=58" alt="Header banner" width="100%"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=F7B500&center=true&vCenter=true&width=720&height=50&lines=Building+full-stack+apps+with+React+%26+Node.js;Integrating+AI+into+products+people+actually+use;Ex-everything-in-a-studio%2C+now+shipping+code;Open+to+junior+%2F+full-stack+roles+%F0%9F%9A%80" alt="Typing animation" />
