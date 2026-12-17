@@ -26,7 +26,7 @@ I'm a **self-taught developer** and the founder of a 3D animation studio I'm jus
 
 Now I'm bringing that same energy to the web.
 
-- 🎓 Computer Science student at **Multimedia University** (graduating Sept 2027)
+- 🎓 Computer Science student at **Multimedia University** (graduating Sept 2028)
 - 🧑‍💻 Finishing an intensive **Full-Stack AI Engineering bootcamp** (Aug – Dec 2026)
 - 🏅 Software Engineering certificate from **Power Learn Project** (MERN stack)
 - 🔭 Currently sharpening: **React patterns (custom hooks, routing), full-stack architecture, deployment, and AI integrations**
